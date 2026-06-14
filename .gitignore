@@ -5,3 +5,20 @@
 
 
 .DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# uv / virtualenv
+.venv/
+
+# local env
+.env
+.env.*
+.envrc
+!.env.example
